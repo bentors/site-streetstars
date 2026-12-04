@@ -1,7 +1,7 @@
 # Street Stars
 
 E-commerce de streetwear da Street Stars, em Next.js 16 + Firebase.
-Arquitetura e decisões: [`docs/superpowers/specs/2026-10-02-redesign-nextjs-design.md`](docs/superpowers/specs/2026-10-02-redesign-nextjs-design.md).
+Arquitetura e decisões: [`docs/architecture.md`](docs/architecture.md).
 
 ## Requisitos
 
